@@ -1,5 +1,10 @@
 <img src="./terminal.svg" width="100%" alt="Soy Miguel, futuro ingeniero de sistemas. En GitHub me encuentras como @dmipaguirre.">
 
+$ cat sobre-mi.txt
+Hola, soy Miguel. Me gusta seguirle la pista a un clic, desde el botón que ves en pantalla hasta la consulta que llega a la base de datos y la respuesta que vuelve al navegador.
+
+Últimamente estoy aprendiendo sobre inteligencia artificial. Me intriga cómo un modelo puede convertir una pregunta en español en una consulta SQL y, sobre todo, cómo saber si entendió bien la pregunta.
+
 <img src="./consola.svg" width="100%" alt="Rompo cosas para entender cómo funcionan. Trabajo con HTML, CSS, JavaScript, React, Astro, Python, SQL y MySQL. Estudio IA, robótica y ciberseguridad.">
 
 <div align="center">
