@@ -50,13 +50,6 @@ Una **fija** es una cifra en el lugar correcto. Una **pica** está en el número
   <img src="https://raw.githubusercontent.com/dmipaguirre/dmipaguirre/output/github-contribution-grid-snake.svg" width="100%" alt="Una serpiente recorre mi calendario de contribuciones">
 </p>
 
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/dmipaguirre/dmipaguirre/output/github-contribution-grid-snake.svg"
-    alt="snake animation"
-  />
-</div>
-
 </details>
 
 ---
