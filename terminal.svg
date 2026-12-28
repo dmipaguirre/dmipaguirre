@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="name description">
+  <title id="name">Miguel · Futuro ingeniero de sistemas</title>
+  <desc id="description">La terminal de dmipaguirre responde al comando whoami. A la derecha, un pequeño robot de píxeles parpadea.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".25">
+      <stop stop-color="#0e0e21"/><stop offset="1" stop-color="#2a2053"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#9382ef" fill="none" stroke-opacity=".19"/>
+    </pattern>
+    <linearGradient id="edge">
+      <stop offset=".38" stop-color="white" stop-opacity="0"/><stop offset=".75" stop-color="white"/>
+    </linearGradient>
+    <mask id="fade"><rect width="1000" height="300" fill="url(#edge)"/></mask>
+    <path id="star" d="M-3 -13H3V-3H13V3H3V13H-3V3H-13V-3H-3Z"/>
+    <style>
+      text {font-family: ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', monospace}
+      @media (prefers-reduced-motion: no-preference) {
+        #cursor {animation: blink 1.25s step-end infinite}
+        #eyes {animation: wink 5s infinite;transform-origin: 0px 0px}
+        #spark {animation: shine 2.8s ease-in-out infinite alternate}
+      }
+      @keyframes blink {60%{opacity:0}}
+      @keyframes wink {0%,45%,49%,100%{transform:scaleY(1)} 47%{transform:scaleY(.12)}}
+      @keyframes shine {from{opacity:.42} to{opacity:1}}
+    </style>
+  </defs>
+  <rect width="1000" height="300" rx="18" fill="url(#night)"/>
+  <rect width="1000" height="300" rx="18" fill="url(#grid)" mask="url(#fade)"/>
+  <g transform="translate(48 42)" font-size="24">
+    <text fill="#54ffbf" y="23">dmipaguirre<tspan fill="#ad9aff">&#160;~&#160;</tspan><tspan fill="#54ffbf">$</tspan><tspan fill="#eeeaff">&#160;whoami</tspan></text>
+    <text y="143" x="-7" fill="#faf8ff" font-weight="bold" font-size="116" letter-spacing="-6">Miguel</text>
+    <path id="cursor" fill="#54ffbf" d="M397 132h62v12h-62z"/>
+    <text y="207" fill="#c6bcff" font-size="33" letter-spacing="-.7">Futuro ingeniero de sistemas</text>
+  </g>
+  <g id="spark" fill="#ab95ff">
+    <use href="#star" x="663" y="80"/><use href="#star" x="935" y="215" fill="#60ffca"/>
+    <use href="#star" transform="translate(906 52) scale(.6)" fill="#fff"/><use href="#star" transform="translate(640 200) scale(.55)" fill="#fff"/>
+  </g>
+  <g transform="translate(796 149) scale(7)" shape-rendering="crispEdges">
+    <path fill="#100f25" d="M-12 17h24v1h-24z"/>
+    <path fill="#8061d8" d="M-1 -13H1V-8H-1zM-16 -3H16V5H-16zM-9 10H9V14H-9z"/>
+    <path fill="#5bffbf" d="M-2 -16H2V-12H-2zM-16 -3h2v6h-2zM14 -3h2v6h-2z"/>
+    <path fill="#9981f5" d="M-10 -9H10V-7H13V9H10V11H-10V9H-13V-7H-10z"/>
+    <path fill="#e1dcff" d="M-10 -9H10V-7H12V7H10V9H-10V7H-13V-7H-10z"/>
+    <path fill="#fff" d="M-10 -9H10V-8H-10zM-13 -7h1V7h-1z"/>
+    <path fill="#121328" d="M-9 -6H9V-4H10V5H8V6H-8V5H-10V-4H-9z"/>
+    <g id="eyes" fill="#54ffbf"><path d="M-6 -3H-3V1H-6zM3 -3H6V1H3z"/></g>
+    <path fill="#54ffbf" d="M-3 2h1v1h4V2h1v2h-6zM-7 12H2v1h-9z"/>
+    <path fill="#b69aff" d="M-8 2h2v1h-2zM6 2h2v1H6z"/>
+  </g>
+</svg>
